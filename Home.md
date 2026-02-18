@@ -3,14 +3,7 @@
 
 This is the central gateway to our entire ecosystem. We are a community dedicated to open-source excellence, knowledge sharing, and building tools that empower developers worldwide.
 
----
 
-## 🛰️ Mission Control
-| 🚀 [[Getting Started]] | 📜 [[Community Guidelines]] | 🤝 [[How to Contribute]] |
-| :--- | :--- | :--- |
-| **New here? Join the journey.** | **Our culture and standards.** | **Find your place in the org.** |
-
----
 
 ## 🌐 Connect With Us
 Stay updated and join the daily conversations. **Our community lives here:**
